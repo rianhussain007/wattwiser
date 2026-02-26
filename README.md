@@ -42,3 +42,6 @@ Then open http://localhost:8501 in your browser.
 - ⚡ Analyze My Bill — The main prediction engine
 - 📊 Bangalore Insights — EDA from real survey data
 - 🌿 Green AI Report — Carbon comparison and impact
+
+## streamlit link
+https://wattwiser-mwy6dxwdvtob3zebkpmmwu.streamlit.app/
