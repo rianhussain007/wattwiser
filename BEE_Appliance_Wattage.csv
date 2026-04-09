@@ -1,0 +1,28 @@
+Appliance,Type,Wattage_W,BEE_Stars,Category,Monthly_kWh_estimate,Usage_hours_per_day_assumed,Notes
+Air Conditioner,1.5 Ton 3-Star Split,1500,3,Cooling,270,6,BEE 2023 labeling standard
+Air Conditioner,1.5 Ton 5-Star Split,1050,5,Cooling,189,6,Most energy efficient common size
+Air Conditioner,1 Ton 3-Star Split,1100,3,Cooling,198,6,Smaller rooms
+Air Conditioner,2 Ton 3-Star Split,2000,3,Cooling,360,6,Large living rooms
+Geyser,15L 4-Star Storage,2000,4,Water Heating,60,1,BEE standard test conditions
+Geyser,25L 3-Star Storage,2000,3,Water Heating,80,1.2,Larger family use
+Geyser,Instant 3kW,3000,NA,Water Heating,45,0.5,Instant heaters — short bursts
+Washing Machine,7kg 5-Star Front Load,500,5,Laundry,15,1,BEE 2022 test standard
+Washing Machine,7kg 3-Star Top Load,700,3,Laundry,21,1,Most common in Bangalore
+Washing Machine,6kg 4-Star Semi-Auto,400,4,Laundry,12,1,Budget segment
+Refrigerator,250L 5-Star Double Door,150,5,Refrigeration,36,24,Runs continuously
+Refrigerator,190L 3-Star Single Door,200,3,Refrigeration,48,24,Runs continuously
+Refrigerator,340L 5-Star Side-by-Side,250,5,Refrigeration,60,24,Premium segment
+Ceiling Fan,Standard 75W BEE,75,NA,Lighting & Fans,18,8,BEE star rated fans use 35W
+Ceiling Fan,BEE 5-Star BLDC,35,5,Lighting & Fans,8.4,8,BLDC motor — highly efficient
+LED Bulb,9W Standard,9,NA,Lighting & Fans,2.2,8,Replaces 60W incandescent
+LED Bulb,12W Standard,12,NA,Lighting & Fans,2.9,8,Replaces 75W incandescent
+LED Tube Light,20W LED Tube,20,NA,Lighting & Fans,4.8,8,Replaces 40W fluorescent
+Television,43 inch LED,80,NA,Entertainment,9.6,4,Average Bangalore household
+Television,55 inch LED,120,NA,Entertainment,14.4,4,Living room TV
+Microwave Oven,25L Convection,1200,NA,Kitchen,12,0.5,Typical daily usage
+Induction Cooktop,2000W Standard,2000,NA,Kitchen,30,0.5,30 min cooking daily
+Electric Iron,1000W Standard,1000,NA,Others,6,0.2,Daily ironing assumption
+Laptop,65W Charger,65,NA,Others,6.5,4,Work from home
+Desktop Computer,300W,300,NA,Others,36,4,Including monitor
+WiFi Router,10W,10,NA,Others,7.2,24,Always on
+Water Pump,0.5 HP Submersible,373,NA,Others,11.2,1,Daily water pumping

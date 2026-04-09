@@ -1,0 +1,8 @@
+Slab_Name,Units_From,Units_To,Cost_Per_Unit_Rs,Surcharge_Per_Unit_Rs,Fixed_Charge_Per_KW_Rs,Effective_From,Notes
+Slab_1,0,50,4.75,0.36,145,2025-04-01,LT-1 Residential Urban KERC 2025
+Slab_2,51,100,5.50,0.36,145,2025-04-01,LT-1 Residential Urban KERC 2025
+Slab_3,101,200,6.00,0.36,145,2025-04-01,LT-1 Residential Urban KERC 2025
+Slab_4,201,999,7.10,0.36,145,2025-04-01,LT-1 Residential Urban KERC 2025
+Gruha_Jyothi_Free,0,200,0.00,0.00,0,2025-04-01,Karnataka Govt scheme — 200 units free for registered consumers
+Gruha_Jyothi_New_Connection,0,58,0.00,0.00,0,2025-04-01,New/unregistered connections get 58 units free
+Electricity_Duty_Percent,NA,NA,5.00,0.00,0,2025-04-01,Applied on energy charge + surcharge only
